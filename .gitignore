@@ -41,3 +41,9 @@ sbom.cdx.json
 image.tar
 image-oci/
 tools/kcheck/bin/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
