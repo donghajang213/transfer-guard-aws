@@ -1,15 +1,15 @@
 locals {
-    azs = ["ap-southeast-2a", "ap-southeast-2b"]
+  azs = ["ap-southeast-2a", "ap-southeast-2b"]
 }
 
 resource "aws_vpc" "main" {
-    cidr_block           = "10.0.0.0/16"
-    enable_dns_support   = true
-    enable_dns_hostnames = true
-    tags                 = { Name = "tg-vpc" }
+  cidr_block           = "10.0.0.0/16"
+  enable_dns_support   = true
+  enable_dns_hostnames = true
+  tags                 = { Name = "tg-vpc" }
 }
 
 resource "aws_internet_gateway" "main" {
-    vpc_id = aws_vpc.main.id
-    tags   = { Name = "tg-igw" }
+  vpc_id = aws_vpc.main.id
+  tags   = { Name = "tg-igw" }
 }
